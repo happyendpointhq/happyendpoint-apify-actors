@@ -1,6 +1,6 @@
 # Happy Endpoint Apify Actors
 
-58 ready-to-run scrapers on the [Apify Store](https://apify.com/happyendpoint) for 26 real estate, retail, classifieds, automotive and travel platforms, including Redfin, Realtor.com, Houzz, Bayut, Property Finder, Idealista, IKEA, Sephora and Tesco. Each actor takes an input form (a location, keyword, category or page link), runs on the Apify cloud and saves its results as a dataset you can download as JSON, CSV or Excel. No code or servers needed. For live data inside your own application, most platforms here also have a REST API.
+59 ready-to-run scrapers on the [Apify Store](https://apify.com/happyendpoint) for 27 real estate, retail, classifieds, automotive and travel platforms, including Redfin, Realtor.com, Houzz, Bayut, Property Finder, Idealista, IKEA, Sephora, Tesco and Priceline. Each actor takes an input form (a location, keyword, category or page link), runs on the Apify cloud and saves its results as a dataset you can download as JSON, CSV or Excel. No code or servers needed. For live data inside your own application, most platforms here also have a REST API.
 
 - All actors on Apify: [apify.com/happyendpoint](https://apify.com/happyendpoint)
 - The same list on our site: [happyendpoint.com/apify-actors](https://happyendpoint.com/apify-actors?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors)
@@ -17,7 +17,7 @@ List as of 2026-12-04.
 - [Classifieds and marketplaces](#classifieds-and-marketplaces) (7 actors)
 - [Automotive](#automotive) (5 actors)
 - [Retail, beauty and grocery](#retail-beauty-and-grocery) (17 actors)
-- [Travel](#travel) (2 actors)
+- [Travel](#travel) (3 actors)
 - [How to run an actor](#how-to-run-an-actor)
 - [FAQ](#faq)
 
@@ -25,7 +25,7 @@ List as of 2026-12-04.
 
 ### Redfin
 
-redfin.com, United States. Also: [API](https://happyendpoint.com/library/redfin-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/redfin-api).
+redfin.com, United States. Also: [Redfin scraper guide](https://happyendpoint.com/redfin-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/redfin-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/redfin-api).
 
 | Actor | What it collects |
 |---|---|
@@ -40,7 +40,7 @@ redfin.com, United States. Also: [API](https://happyendpoint.com/library/redfin-
 
 ### Realtor.com
 
-realtor.com, United States. Also: [API](https://happyendpoint.com/library/realtor-com-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
+realtor.com, United States. Also: [Realtor.com scraper guide](https://happyendpoint.com/realtor-com-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/realtor-com-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
 
 | Actor | What it collects |
 |---|---|
@@ -61,7 +61,7 @@ bayut.com, United Arab Emirates. Also: [API](https://happyendpoint.com/library/b
 
 ### Idealista
 
-idealista.com, Spain, Italy and Portugal. Also: [API](https://happyendpoint.com/library/idealista-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
+idealista.com, Spain, Italy and Portugal. Also: [Idealista scraper guide](https://happyendpoint.com/idealista-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/idealista-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
 
 | Actor | What it collects |
 |---|---|
@@ -79,7 +79,7 @@ propertyfinder.ae, United Arab Emirates. Also: [API](https://happyendpoint.com/l
 
 ### Rent.com
 
-rent.com, United States. Also: [API](https://happyendpoint.com/library/rent-com-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/rent-com-api).
+rent.com, United States. Also: [Rent.com scraper guide](https://happyendpoint.com/rent-com-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/rent-com-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/rent-com-api).
 
 | Actor | What it collects |
 |---|---|
@@ -88,7 +88,7 @@ rent.com, United States. Also: [API](https://happyendpoint.com/library/rent-com-
 
 ### Wasalt
 
-wasalt.sa, Saudi Arabia. Also: [API](https://happyendpoint.com/library/wasalt-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/wasalt-api).
+wasalt.sa, Saudi Arabia. Also: [Wasalt scraper guide](https://happyendpoint.com/wasalt-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/wasalt-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/wasalt-api).
 
 | Actor | What it collects |
 |---|---|
@@ -97,7 +97,7 @@ wasalt.sa, Saudi Arabia. Also: [API](https://happyendpoint.com/library/wasalt-ap
 
 ### 28Hse
 
-28hse.com, Hong Kong. Also: [API](https://happyendpoint.com/library/28hse-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
+28hse.com, Hong Kong. Also: [28Hse scraper guide](https://happyendpoint.com/28hse-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/28hse-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
 
 | Actor | What it collects |
 |---|---|
@@ -105,7 +105,7 @@ wasalt.sa, Saudi Arabia. Also: [API](https://happyendpoint.com/library/wasalt-ap
 
 ### 99.co Singapore
 
-99.co, Singapore. Also: [API](https://happyendpoint.com/library/99co-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/99co-api).
+99.co, Singapore. Also: [99.co Singapore scraper guide](https://happyendpoint.com/99co-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/99co-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/99co-api).
 
 | Actor | What it collects |
 |---|---|
@@ -113,7 +113,7 @@ wasalt.sa, Saudi Arabia. Also: [API](https://happyendpoint.com/library/wasalt-ap
 
 ### Cian
 
-cian.ru, Russia. Also: [API](https://happyendpoint.com/library/cian-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/cian-api).
+cian.ru, Russia. Also: [Cian scraper guide](https://happyendpoint.com/cian-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/cian-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/cian-api).
 
 | Actor | What it collects |
 |---|---|
@@ -131,7 +131,7 @@ cian.ru, Russia. Also: [API](https://happyendpoint.com/library/cian-api?utm_sour
 
 ### 4Sale Kuwait
 
-q84sale.com, Kuwait. Also: [API](https://happyendpoint.com/library/4sale-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
+q84sale.com, Kuwait. Also: [4Sale Kuwait scraper guide](https://happyendpoint.com/4sale-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/4sale-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
 
 | Actor | What it collects |
 |---|---|
@@ -140,7 +140,7 @@ q84sale.com, Kuwait. Also: [API](https://happyendpoint.com/library/4sale-api?utm
 
 ### Gumtree
 
-gumtree.com, United Kingdom. Also: [API](https://happyendpoint.com/library/gumtree-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
+gumtree.com, United Kingdom. Also: [Gumtree scraper guide](https://happyendpoint.com/gumtree-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/gumtree-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
 
 | Actor | What it collects |
 |---|---|
@@ -148,7 +148,7 @@ gumtree.com, United Kingdom. Also: [API](https://happyendpoint.com/library/gumtr
 
 ### Haraj
 
-haraj.com.sa, Saudi Arabia. Also: [API](https://happyendpoint.com/library/haraj-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/haraj-api).
+haraj.com.sa, Saudi Arabia. Also: [Haraj scraper guide](https://happyendpoint.com/haraj-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/haraj-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/haraj-api).
 
 | Actor | What it collects |
 |---|---|
@@ -156,7 +156,7 @@ haraj.com.sa, Saudi Arabia. Also: [API](https://happyendpoint.com/library/haraj-
 
 ### Milanuncios
 
-milanuncios.com, Spain. Also: [API](https://happyendpoint.com/library/milanuncios-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
+milanuncios.com, Spain. Also: [Milanuncios scraper guide](https://happyendpoint.com/milanuncios-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/milanuncios-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
 
 | Actor | What it collects |
 |---|---|
@@ -164,7 +164,7 @@ milanuncios.com, Spain. Also: [API](https://happyendpoint.com/library/milanuncio
 
 ### Njuškalo
 
-njuskalo.hr, Croatia. Also: [API](https://happyendpoint.com/library/njuskalo-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
+njuskalo.hr, Croatia. Also: [Njuškalo scraper guide](https://happyendpoint.com/njuskalo-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/njuskalo-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
 
 | Actor | What it collects |
 |---|---|
@@ -172,7 +172,7 @@ njuskalo.hr, Croatia. Also: [API](https://happyendpoint.com/library/njuskalo-api
 
 ### Yad2
 
-yad2.co.il, Israel. Also: [API](https://happyendpoint.com/library/yad2-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/yad2-api).
+yad2.co.il, Israel. Also: [Yad2 scraper guide](https://happyendpoint.com/yad2-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/yad2-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/yad2-api).
 
 | Actor | What it collects |
 |---|---|
@@ -182,7 +182,7 @@ yad2.co.il, Israel. Also: [API](https://happyendpoint.com/library/yad2-api?utm_s
 
 ### Motory
 
-motory.com, Saudi Arabia and Jordan. Also: [API](https://happyendpoint.com/library/motory-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/motory-api).
+motory.com, Saudi Arabia and Jordan. Also: [Motory scraper guide](https://happyendpoint.com/motory-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/motory-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/motory-api).
 
 | Actor | What it collects |
 |---|---|
@@ -196,7 +196,7 @@ motory.com, Saudi Arabia and Jordan. Also: [API](https://happyendpoint.com/libra
 
 ### Houzz
 
-houzz.com, Global. Also: [API](https://happyendpoint.com/library/houzz-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
+houzz.com, Global. Also: [Houzz scraper guide](https://happyendpoint.com/houzz-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/houzz-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
 
 | Actor | What it collects |
 |---|---|
@@ -209,7 +209,7 @@ houzz.com, Global. Also: [API](https://happyendpoint.com/library/houzz-api?utm_s
 
 ### Ninja
 
-ananinja.com, Saudi Arabia and the GCC. Also: [API](https://happyendpoint.com/library/ninja-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/ninja-api).
+ananinja.com, Saudi Arabia and the GCC. Also: [Ninja scraper guide](https://happyendpoint.com/ninja-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/ninja-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/ninja-api).
 
 | Actor | What it collects |
 |---|---|
@@ -221,7 +221,7 @@ ananinja.com, Saudi Arabia and the GCC. Also: [API](https://happyendpoint.com/li
 
 ### Ikea
 
-ikea.com, Global. Also: [API](https://happyendpoint.com/library/ikea-pro?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/ikea-api).
+ikea.com, Global. Also: [Ikea scraper guide](https://happyendpoint.com/ikea-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/ikea-pro?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/ikea-api).
 
 | Actor | What it collects |
 |---|---|
@@ -230,7 +230,7 @@ ikea.com, Global. Also: [API](https://happyendpoint.com/library/ikea-pro?utm_sou
 
 ### iGraal
 
-igraal.com, France, Germany, Spain and Poland. Also: [API](https://happyendpoint.com/library/igraal-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
+igraal.com, France, Germany, Spain and Poland. Also: [iGraal scraper guide](https://happyendpoint.com/igraal-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/igraal-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
 
 | Actor | What it collects |
 |---|---|
@@ -238,7 +238,7 @@ igraal.com, France, Germany, Spain and Poland. Also: [API](https://happyendpoint
 
 ### Kohls
 
-kohls.com, United States. Also: [API](https://happyendpoint.com/library/kohls-data?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/kohls-api).
+kohls.com, United States. Also: [Kohls scraper guide](https://happyendpoint.com/kohls-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/kohls-data?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/kohls-api).
 
 | Actor | What it collects |
 |---|---|
@@ -246,7 +246,7 @@ kohls.com, United States. Also: [API](https://happyendpoint.com/library/kohls-da
 
 ### Sephora
 
-sephora.com, United States. Also: [API](https://happyendpoint.com/library/sephora-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/sephora-api).
+sephora.com, United States. Also: [Sephora scraper guide](https://happyendpoint.com/sephora-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/sephora-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/sephora-api).
 
 | Actor | What it collects |
 |---|---|
@@ -254,7 +254,7 @@ sephora.com, United States. Also: [API](https://happyendpoint.com/library/sephor
 
 ### Tesco
 
-tesco.com, United Kingdom and Ireland. Also: [API](https://happyendpoint.com/library/tesco-data?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
+tesco.com, United Kingdom and Ireland. Also: [Tesco scraper guide](https://happyendpoint.com/tesco-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/tesco-data?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
 
 | Actor | What it collects |
 |---|---|
@@ -264,12 +264,20 @@ tesco.com, United Kingdom and Ireland. Also: [API](https://happyendpoint.com/lib
 
 ### Vrbo
 
-vrbo.com, Global. Also: [API](https://happyendpoint.com/library/vrbo-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
+vrbo.com, Global. Also: [Vrbo scraper guide](https://happyendpoint.com/vrbo-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/vrbo-api?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors).
 
 | Actor | What it collects |
 |---|---|
 | [Vrbo Scraper: Vacation Rentals, Prices and Ratings](https://apify.com/happyendpoint/vrbo-vacation-rental-search-scraper) | Search Vrbo vacation rentals in the US, France, Germany, New Zealand and Australia by destination, map point, map area or search page link. Each result has the rental name, a short summary, nightly price, guest score and review count. Filters cover dates, guests, beds, amenities and booking options. |
 | [Vrbo Price and Availability Scraper: Rates and Calendar](https://apify.com/happyendpoint/vrbo-price-availability-scraper) | Track one Vrbo rental by property ID: the booking calendar day by day with minimum stay and arrival days, the full price of a stay for your dates and guests under each rate plan with fees and taxes, and the refund deadlines of the stay. Made for rate monitoring and availability tracking. |
+
+### Priceline
+
+priceline.com, Global. Also: [Priceline scraper guide](https://happyendpoint.com/priceline-scraper?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [API](https://happyendpoint.com/library/priceline-pro?utm_source=github&utm_medium=readme&utm_campaign=happyendpoint-apify-actors), [GitHub repo](https://github.com/happyendpointhq/priceline-api).
+
+| Actor | What it collects |
+|---|---|
+| [Priceline Hotels Scraper](https://apify.com/happyendpoint/priceline-hotels-scraper) | Priceline hotel scraper & API: extract real-time hotel prices, room rates, availability, star and guest ratings, amenities, photos and verified reviews for any city and dates. Hotel price monitoring and travel/OTA data. No proxies or location IDs needed. Export CSV, Excel. Booking.com alternative. |
 
 ## How to run an actor
 

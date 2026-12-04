@@ -1,7 +1,7 @@
 {
   "source": "https://apify.com/happyendpoint",
   "asOf": "2026-12-04",
-  "count": 58,
+  "count": 59,
   "actors": [
     {
       "id": "happyendpoint/uae-real-estate-agent-scraper",
@@ -512,6 +512,16 @@
       "domain": "ananinja.com",
       "market": "Saudi Arabia and the GCC",
       "sector": "Retail, beauty and grocery"
+    },
+    {
+      "id": "happyendpoint/priceline-hotels-scraper",
+      "title": "Priceline Hotels Scraper",
+      "description": "Priceline hotel scraper & API: extract real-time hotel prices, room rates, availability, star and guest ratings, amenities, photos and verified reviews for any city and dates. Hotel price monitoring and travel/OTA data. No proxies or location IDs needed. Export CSV, Excel. Booking.com alternative.",
+      "url": "https://apify.com/happyendpoint/priceline-hotels-scraper",
+      "platform": "Priceline",
+      "domain": "priceline.com",
+      "market": "Global",
+      "sector": "Travel"
     },
     {
       "id": "happyendpoint/redfin-foreclosures-scraper",
